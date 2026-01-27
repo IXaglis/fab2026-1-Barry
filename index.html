@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barry's Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Barry's Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#daily-homework">Daily Homework</a></li>
+                <li><a href="#final-project">Final Project</a></li>
+                <li><a href="#about-me">About Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Welcome to My Portfolio</h1>
+            <p class="subtitle">A Collection of Academic Work and Projects</p>
+            <a href="#daily-homework" class="cta-button">Explore My Work</a>
+        </div>
+    </section>
+
+    <!-- Daily Homework Section -->
+    <section id="daily-homework" class="daily-homework">
+        <div class="container">
+            <h2>Daily Homework</h2>
+            <p class="section-description">Weekly assignments and learning progress throughout the semester</p>
+            <div class="homework-list">
+                <!-- Week 1 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(1)">
+                        <span class="week-title">Week 1</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week1">
+                        <p><strong>Assignment:</strong> Introduction to Web Development</p>
+                        <p><strong>Status:</strong> <span class="status-complete">Completed</span></p>
+                        <p><strong>Due Date:</strong> January 31, 2026</p>
+                        <p><strong>Topics:</strong> HTML basics, CSS fundamentals, JavaScript introduction</p>
+                    </div>
+                </div>
+
+                <!-- Week 2 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(2)">
+                        <span class="week-title">Week 2</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week2">
+                        <p><strong>Assignment:</strong> CSS Layouts and Styling</p>
+                        <p><strong>Status:</strong> <span class="status-complete">Completed</span></p>
+                        <p><strong>Due Date:</strong> February 7, 2026</p>
+                        <p><strong>Topics:</strong> Flexbox, Grid, Responsive Design</p>
+                    </div>
+                </div>
+
+                <!-- Week 3 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(3)">
+                        <span class="week-title">Week 3</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week3">
+                        <p><strong>Assignment:</strong> DOM Manipulation</p>
+                        <p><strong>Status:</strong> <span class="status-complete">Completed</span></p>
+                        <p><strong>Due Date:</strong> February 14, 2026</p>
+                        <p><strong>Topics:</strong> Event Handling, DOM API, Form Validation</p>
+                    </div>
+                </div>
+
+                <!-- Week 4 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(4)">
+                        <span class="week-title">Week 4</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week4">
+                        <p><strong>Assignment:</strong> JavaScript Functions and Scope</p>
+                        <p><strong>Status:</strong> <span class="status-complete">Completed</span></p>
+                        <p><strong>Due Date:</strong> February 21, 2026</p>
+                        <p><strong>Topics:</strong> Function declarations, Arrow functions, Closures</p>
+                    </div>
+                </div>
+
+                <!-- Week 5 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(5)">
+                        <span class="week-title">Week 5</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week5">
+                        <p><strong>Assignment:</strong> Asynchronous JavaScript</p>
+                        <p><strong>Status:</strong> <span class="status-in-progress">In Progress</span></p>
+                        <p><strong>Due Date:</strong> February 28, 2026</p>
+                        <p><strong>Topics:</strong> Promises, Async/Await, Callbacks</p>
+                    </div>
+                </div>
+
+                <!-- Week 6 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(6)">
+                        <span class="week-title">Week 6</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week6">
+                        <p><strong>Assignment:</strong> API Integration</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> March 7, 2026</p>
+                        <p><strong>Topics:</strong> REST APIs, Fetch API, Data Parsing</p>
+                    </div>
+                </div>
+
+                <!-- Week 7 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(7)">
+                        <span class="week-title">Week 7</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week7">
+                        <p><strong>Assignment:</strong> Advanced CSS</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> March 14, 2026</p>
+                        <p><strong>Topics:</strong> Animations, Transitions, Transform</p>
+                    </div>
+                </div>
+
+                <!-- Week 8 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(8)">
+                        <span class="week-title">Week 8</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week8">
+                        <p><strong>Assignment:</strong> Midterm Project</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> March 21, 2026</p>
+                        <p><strong>Topics:</strong> Integration of all previous concepts</p>
+                    </div>
+                </div>
+
+                <!-- Week 9 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(9)">
+                        <span class="week-title">Week 9</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week9">
+                        <p><strong>Assignment:</strong> Introduction to Frameworks</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> March 28, 2026</p>
+                        <p><strong>Topics:</strong> React basics, Components, JSX</p>
+                    </div>
+                </div>
+
+                <!-- Week 10 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(10)">
+                        <span class="week-title">Week 10</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week10">
+                        <p><strong>Assignment:</strong> State Management</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> April 4, 2026</p>
+                        <p><strong>Topics:</strong> Props, State, Hooks</p>
+                    </div>
+                </div>
+
+                <!-- Week 11 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(11)">
+                        <span class="week-title">Week 11</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week11">
+                        <p><strong>Assignment:</strong> Advanced React Patterns</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> April 11, 2026</p>
+                        <p><strong>Topics:</strong> Context API, Custom Hooks</p>
+                    </div>
+                </div>
+
+                <!-- Week 12 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(12)">
+                        <span class="week-title">Week 12</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week12">
+                        <p><strong>Assignment:</strong> Backend Basics with Node.js</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> April 18, 2026</p>
+                        <p><strong>Topics:</strong> Express.js, Server setup, Routing</p>
+                    </div>
+                </div>
+
+                <!-- Week 13 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(13)">
+                        <span class="week-title">Week 13</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week13">
+                        <p><strong>Assignment:</strong> Database Integration</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> April 25, 2026</p>
+                        <p><strong>Topics:</strong> MongoDB, SQL basics, ORM</p>
+                    </div>
+                </div>
+
+                <!-- Week 14 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(14)">
+                        <span class="week-title">Week 14</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week14">
+                        <p><strong>Assignment:</strong> Authentication and Security</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> May 2, 2026</p>
+                        <p><strong>Topics:</strong> JWT, Password hashing, Security best practices</p>
+                    </div>
+                </div>
+
+                <!-- Week 15 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(15)">
+                        <span class="week-title">Week 15</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week15">
+                        <p><strong>Assignment:</strong> Full Stack Application</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> May 9, 2026</p>
+                        <p><strong>Topics:</strong> Frontend and Backend integration</p>
+                    </div>
+                </div>
+
+                <!-- Week 16 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(16)">
+                        <span class="week-title">Week 16</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week16">
+                        <p><strong>Assignment:</strong> Testing and Debugging</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> May 16, 2026</p>
+                        <p><strong>Topics:</strong> Unit tests, Integration tests, Debugging tools</p>
+                    </div>
+                </div>
+
+                <!-- Week 17 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(17)">
+                        <span class="week-title">Week 17</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week17">
+                        <p><strong>Assignment:</strong> Deployment and DevOps</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> May 23, 2026</p>
+                        <p><strong>Topics:</strong> Docker, CI/CD, Cloud deployment</p>
+                    </div>
+                </div>
+
+                <!-- Week 18 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(18)">
+                        <span class="week-title">Week 18</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week18">
+                        <p><strong>Assignment:</strong> Performance Optimization</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> May 30, 2026</p>
+                        <p><strong>Topics:</strong> Caching, Code splitting, Lazy loading</p>
+                    </div>
+                </div>
+
+                <!-- Week 19 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(19)">
+                        <span class="week-title">Week 19</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week19">
+                        <p><strong>Assignment:</strong> Advanced Topics Review</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> June 6, 2026</p>
+                        <p><strong>Topics:</strong> Microservices, GraphQL, Websockets</p>
+                    </div>
+                </div>
+
+                <!-- Week 20 -->
+                <div class="homework-item">
+                    <div class="homework-header" onclick="toggleWeek(20)">
+                        <span class="week-title">Week 20</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                    <div class="homework-content" id="week20">
+                        <p><strong>Assignment:</strong> Final Review and Preparation</p>
+                        <p><strong>Status:</strong> <span class="status-pending">Pending</span></p>
+                        <p><strong>Due Date:</strong> June 13, 2026</p>
+                        <p><strong>Topics:</strong> Final exam preparation, Portfolio review</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Project Section -->
+    <section id="final-project" class="final-project">
+        <div class="container">
+            <h2>Final Project</h2>
+            <p class="section-description">Capstone project showcasing integrated skills and knowledge</p>
+            <div class="project-card">
+                <h3>E-Learning Management System</h3>
+                <p><strong>Description:</strong> A comprehensive web-based platform for course management, assignment submission, and student-teacher interaction.</p>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <h4>Technologies Used:</h4>
+                        <p>React, Node.js, MongoDB, Express.js, JWT Authentication</p>
+                    </div>
+                    <div class="detail-item">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>User authentication and role-based access control</li>
+                            <li>Course creation and management</li>
+                            <li>Assignment submission and grading system</li>
+                            <li>Real-time notifications and messaging</li>
+                            <li>Progress tracking and analytics dashboard</li>
+                            <li>Responsive design for mobile and desktop</li>
+                        </ul>
+                    </div>
+                    <div class="detail-item">
+                        <h4>Status:</h4>
+                        <p><span class="status-in-progress">In Progress</span> - Expected completion: June 13, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me" class="about-me">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Hello! I'm Barry, a passionate web developer and student currently pursuing my studies in web development and software engineering. 
+                        I'm dedicated to creating efficient, user-friendly applications and continuously expanding my knowledge in modern technologies.
+                    </p>
+                    <p>
+                        With a strong foundation in HTML, CSS, and JavaScript, I've been exploring advanced topics including React, Node.js, and full-stack development. 
+                        I believe in writing clean, maintainable code and following best practices in software development.
+                    </p>
+                    <h3>Skills & Expertise</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>Frontend Development</h4>
+                            <ul>
+                                <li>HTML5 & CSS3</li>
+                                <li>JavaScript (ES6+)</li>
+                                <li>React</li>
+                                <li>Responsive Design</li>
+                                <li>CSS Frameworks</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Backend Development</h4>
+                            <ul>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>RESTful APIs</li>
+                                <li>Database Design</li>
+                                <li>Authentication</li>
+                            </ul>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Tools & Technologies</h4>
+                            <ul>
+                                <li>Git & Version Control</li>
+                                <li>MongoDB</li>
+                                <li>SQL Databases</li>
+                                <li>Docker</li>
+                                <li>Testing Frameworks</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Barry's Portfolio. All rights reserved.</p>
+            <p>Last updated: January 27, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
